@@ -1,0 +1,278 @@
+﻿/* Estilos generales */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    padding: 20px;
+    max-width: 90%;
+    margin: auto;
+    padding-top: 80px; /* Espacio superior para separar del encabezado */
+}
+
+/* ENCABEZADO CON MARGENES */
+.header {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 5px 20px;
+    height: 180px;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    color: white;
+    border-bottom: 4px solid #004085;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* CONTENEDOR DEL TITULO Y SLOGAN */
+.title-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+/* TITULO PRINCIPAL */
+.title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+}
+
+/* Evitar que el eslogan se divida en varias lineas */
+.slogan {
+    font-size: 1.8rem;
+    font-style: italic;
+    color: #f8f9fc;
+    display: inline-block;
+    line-height: normal;
+}
+
+/* Contenedor de "powered by" alineado correctamente */
+.powered-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -60px;
+    padding-right: 20px;
+}
+
+/* Contenedor del "powered by" */
+.powered-container {
+    text-align: right;
+    padding-right: 50px;
+}
+
+/* Estilo del "powered by" */
+.powered-by {
+    font-size: 0.9rem;
+    color: #f8f9fc;
+    font-style: italic;
+    text-align: right;
+    margin: 0;
+}
+
+.powered-by a {
+    color: #ffcc00;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.powered-by a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos del nuevo titulo debajo de "powered by" */
+.new-title {
+    font-size: 1rem;
+    color: white;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 0;
+}
+
+/* Mensaje informativo */
+.info {
+    color: #555;
+    font-size: 0.9rem;
+    margin: 5px 0 15px 0;
+    font-style: italic;
+}
+
+/* Botones */
+button {
+    background: linear-gradient(90deg, #28a745, #218838);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background: linear-gradient(90deg, #218838, #1e7e34);
+    transform: scale(1.08);
+}
+
+/* Input de archivos */
+input[type="file"] {
+    margin: 15px 0;
+    padding: 10px;
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* Mensaje de estado */
+.mensaje {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.mensaje:not(:empty) {
+    background-color: #e8f5e9;
+    border: 2px solid #4caf50;
+    color: #2e7d32;
+}
+
+/* Area de estadisticas */
+.stats {
+    display: none;
+    background-color: #e8f5e9;
+    border: 2px solid #4caf50;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 20px 0;
+    width: fit-content;
+    max-width: 420px;
+    min-width: 280px;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    color: #2e7d32;
+    line-height: 1.8;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stats.visible {
+    display: inline-block;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1200px) {
+    .title {
+        font-size: 2.8rem;
+    }
+
+    .slogan {
+        font-size: 1.2rem;
+    }
+
+    .new-title {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .header {
+        height: auto;
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .slogan {
+        font-size: 1.1rem;
+    }
+
+    .powered-wrapper {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .powered-container {
+        text-align: left;
+    }
+
+    .powered-by {
+        text-align: left;
+    }
+
+    .new-title {
+        text-align: left;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 15px;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+
+    .slogan {
+        font-size: 0.95rem;
+    }
+
+    .powered-by {
+        font-size: 0.8rem;
+    }
+
+    .new-title {
+        font-size: 0.85rem;
+    }
+
+    .container {
+        padding: 15px;
+        padding-top: 60px;
+    }
+
+    button {
+        font-size: 1rem;
+        padding: 12px 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .title {
+        font-size: 1.6rem;
+    }
+
+    .slogan {
+        font-size: 0.85rem;
+    }
+
+    .powered-by {
+        font-size: 0.7rem;
+    }
+
+    .new-title {
+        font-size: 0.75rem;
+    }
+}

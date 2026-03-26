@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>toolBOX - TXT a XLS SRI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="title-container">
+            <h1 class="title">toolBOX <span class="slogan">SOFTWARE que facilita tu vida</span></h1>
+        </div>
+
+        <div class="powered-wrapper">
+            <div class="powered-container">
+                <p class="powered-by">
+                    powered by <a href="https://youtube.com/shorts/hdSugISiGcE?feature=share" target="_blank" class="rentabilidad">rentabilidadECUADOR</a>
+                </p>
+                <p class="new-title">GJVcorp TXT a XLS - SRI</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <main class="container">
+        <h2>Convertir Archivos TXT de SRI a Excel</h2>
+        <p class="info">Procesa archivos de impuestos recuperados del SRI y expórtalos a formato Excel</p>
+        <input type="file" id="fileInput" multiple accept=".txt">
+        <button onclick="procesarArchivos()">Procesar y Exportar Excel</button>
+
+        <div id="stats" class="stats">
+            <div><strong>Registros procesados:</strong> <span id="totalRegistros">0</span></div>
+            <div><strong>Registros únicos:</strong> <span id="registrosUnicos">0</span></div>
+            <div><strong>Duplicados eliminados:</strong> <span id="duplicadosEliminados">0</span></div>
+        </div>
+
+        <p id="mensaje" class="mensaje"></p>
+    </main>
+
+</body>
+</html>

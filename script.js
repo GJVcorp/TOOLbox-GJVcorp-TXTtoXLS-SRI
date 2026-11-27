@@ -1,4 +1,4 @@
-﻿let datosProcesados = [];
+let datosProcesados = [];
 let identificacionContribuyente = null;
 
 function limpiarIdentificacion(id) {

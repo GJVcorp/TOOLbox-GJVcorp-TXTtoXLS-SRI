@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gjvcorp.github.io/TOOLbox-GJVcorp-TXTtoXLS-SRI/sitemap.xml

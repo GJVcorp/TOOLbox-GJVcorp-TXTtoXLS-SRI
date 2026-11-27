@@ -1,4 +1,4 @@
-﻿/* Estilos generales */
+/* Estilos generales */
 
 body {
     font-family: 'Poppins', sans-serif;
@@ -276,3 +276,5 @@ input[type="file"] {
         font-size: 0.75rem;
     }
 }
+
+.title { margin: 0; }
